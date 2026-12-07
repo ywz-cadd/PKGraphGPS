@@ -36,6 +36,8 @@ To make PKGraphGPS convenient for researchers to use, we provide a **[PKGraphGPS
 | `data/pk_vivo_external_test_data.csv` | Processed external test set | 1,116 |
 | `data/external_raw_data.csv` | Collected external records before conversion to the model input format | 7,598 |
 
+Note: The PBPK-simulated pretraining data (data/pk_vivo_pretrain_data.csv, 141,400 records) is not hosted on GitHub due to file size. Please download it from Zenodo: https://zenodo.org/records/24917150. After download, place the file at data/pk_vivo_pretrain_data.csv.
+
 The processed datasets contain `SMILES`, `Dose[mg/kg]`, and 45 target columns. Doses must be finite and positive; the dataset loader applies `log10` before dose encoding. Target values are already transformed, as indicated by the `lg` and `logit` column names. 
 
 Experimental training data are not distributed because of confidentiality restrictions. The public data therefore support pretraining and external evaluation in principle, but do not reproduce the experimental fine-tuning dataset.
